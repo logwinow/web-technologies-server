@@ -1,0 +1,25 @@
+{
+  "encoding": "UTF-8",
+  "headers": {
+    "/*": {
+      "Access-Control-Allow-Origin": "*",
+      "Content-Type": "text/html; charset=UTF-8",
+      "X-Reply": "miniganka"
+    },
+    "/promise/*": {
+      "Access-Control-Allow-Origin": "*",
+      "Content-Type": "text/plain; charset=UTF-8",
+      "X-Reply": "miniganka"
+    },
+    "/fetch/*": {
+      "Access-Control-Allow-Origin": "*",
+      "Content-Type": "text/html; charset=UTF-8",
+      "X-Reply": "miniganka"
+    },    
+    "/login/*": {
+      "Access-Control-Allow-Origin": "*",
+      "Content-Type": "text/plain; charset=UTF-8",
+      "X-Reply": "miniganka"
+    }    
+  }    
+}
